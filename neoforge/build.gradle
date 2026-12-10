@@ -82,7 +82,6 @@ dependencies {
     // Dev-runtime niceties: never compiled against, never shipped, never a dependency. Left out of the
     // game-test and datagen runs, where they only add load time and ways to fail.
     if (!runningGameTest && !runningDataGen) {
-        localRuntime("squeek.appleskin:appleskin-neoforge:${rootProject.appleskin_neoforge_version}")
         localRuntime("mezz.jei:jei-${rootProject.minecraft_version}-neoforge:${rootProject.jei_version}")
     }
 }

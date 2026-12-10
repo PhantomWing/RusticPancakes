@@ -39,7 +39,7 @@ subprojects {
     loom {
         silentMojangMappingsLicense()
 
-        // Two JVM arguments from Mojang's 26.3 version manifest that Loom doesn't pass to dev runs (the portal
+        // Two JVM arguments from Mojang's 26.3 and 26.4 version manifests that Loom doesn't pass to dev runs (the portal
         // adds them to its runs too). Without StackShadowPages=32 the client died natively on Windows in about
         // 4 of 10 starts while compiling shaders; the export puts LWJGL on its production memory backend.
         runs {
@@ -74,11 +74,6 @@ allprojects {
 
         maven { url = 'https://maven.neoforged.net/releases' }
 
-        // AppleSkin (dev-runtime only)
-        maven {
-            url = "https://maven.ryanliptak.com/"
-        }
-
         // JEI (dev-runtime only)
         maven {
             name = "Jared's maven"
@@ -88,14 +83,6 @@ allprojects {
                 includeGroup "mezz.jei"
                 includeGroup "net.mezzdev.config"
             }
-        }
-
-        // Cloth Config (dev-runtime only: AppleSkin needs it on Fabric). Scoped to its group so this
-        // maven doesn't broaden resolution for anything else.
-        maven {
-            name = "shedaniel"
-            url = "https://maven.shedaniel.me/"
-            content { includeGroup "me.shedaniel.cloth" }
         }
     }
 

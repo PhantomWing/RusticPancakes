@@ -121,7 +121,7 @@ public class PancakeBlock extends Block {
         this.removeServing(level, pos, state);
 
         // Play a sound, for taking the serving.
-        level.playSound(null, pos, SoundEvents.WOOL_BREAK, SoundSource.PLAYERS, 0.8F, 0.8F);
+        SoundEvents.WOOL.breakSound().ifPresent(sound -> level.playSound(null, pos, sound.value(), SoundSource.PLAYERS, 0.8F, 0.8F));
 
         return InteractionResult.SUCCESS;
     }
@@ -140,7 +140,7 @@ public class PancakeBlock extends Block {
             heldStack.shrink(1);
         }
 
-        level.playSound(null, pos, SoundEvents.WOOL_PLACE, SoundSource.PLAYERS, 0.8F, 0.8F);
+        SoundEvents.WOOL.placeSound().ifPresent(sound -> level.playSound(null, pos, sound.value(), SoundSource.PLAYERS, 0.8F, 0.8F));
 
         return InteractionResult.SUCCESS;
     }

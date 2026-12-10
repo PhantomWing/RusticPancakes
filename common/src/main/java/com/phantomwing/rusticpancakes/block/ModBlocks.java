@@ -9,6 +9,7 @@ import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.*;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 
 import java.util.function.Supplier;
 
@@ -26,7 +27,7 @@ public class ModBlocks {
     private static RegistrySupplier<Block> registerPancakes(String name, Supplier<Item> servingItem) {
         ResourceKey<Block> key = ResourceKey.create(Registries.BLOCK, RusticPancakes.resourceLocation(name));
         return BLOCKS.register(name, () -> new PancakeBlock(servingItem, Block.Properties.ofFullCopy(Blocks.CAKE)
-                .sound(SoundType.WOOD)
+                .sound(BlockSoundSets.WOOD)
                 .setId(key)));
     }
 
