@@ -24,6 +24,7 @@ import java.util.List;
 import java.util.function.Consumer;
 
 import static com.phantomwing.rusticpancakes.gametest.TestCompat.analogSignal;
+import static com.phantomwing.rusticpancakes.gametest.TestCompat.drops;
 import static com.phantomwing.rusticpancakes.gametest.TestCompat.entitiesLoadedAroundSpawn;
 import static com.phantomwing.rusticpancakes.gametest.TestCompat.fail;
 import static com.phantomwing.rusticpancakes.gametest.TestCompat.mockServerPlayer;
@@ -279,7 +280,7 @@ public final class PancakeGameTest {
     /** Fails the test unless breaking a stack of {@code pancakes} drops exactly {@code expected}. */
     private static void expectDrops(GameTestHelper helper, int pancakes, List<ItemStack> expected) {
         BlockState state = stackOf(ModBlocks.PANCAKES.get(), pancakes);
-        List<ItemStack> drops = Block.getDrops(state, helper.getLevel(), helper.absolutePos(STACK), null);
+        List<ItemStack> drops = drops(state, helper.getLevel(), helper.absolutePos(STACK), null);
         boolean same = drops.size() == expected.size();
         for (int i = 0; same && i < drops.size(); i++) {
             same = ItemStack.matches(drops.get(i), expected.get(i));
