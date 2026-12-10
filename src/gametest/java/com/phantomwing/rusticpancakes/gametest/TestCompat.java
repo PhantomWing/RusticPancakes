@@ -5,10 +5,15 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.server.level.ServerPlayer;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.ChunkPos;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraftforge.common.util.FakePlayer;
+import org.jetbrains.annotations.Nullable;
 
+import java.util.List;
 import java.util.UUID;
 
 /**
@@ -23,6 +28,14 @@ public final class TestCompat {
     /** Fails the test. {@code GameTestHelper.fail} takes only a Component from 1.21.5 to 1.21.8. */
     public static void fail(GameTestHelper helper, String message) {
         helper.fail(message);
+    }
+
+    /**
+     * What {@code state} drops at {@code pos}, with {@code blockEntity} in it, broken by nothing. 26.4 asks for the
+     * breaker and its tool too.
+     */
+    public static List<ItemStack> drops(BlockState state, ServerLevel level, BlockPos pos, @Nullable BlockEntity blockEntity) {
+        return Block.getDrops(state, level, pos, blockEntity);
     }
 
     /** What a comparator reads from {@code state}. From 1.21.9 the read takes the side it comes from. */
