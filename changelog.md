@@ -1,7 +1,7 @@
 # 1.2.3
 
 ### Additions
-- Added Brazilian Portuguese translation
+- Added Brazilian Portuguese translations (thank you McThaWeb!)
 
 
 # 1.2.2
