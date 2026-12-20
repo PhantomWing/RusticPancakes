@@ -1,3 +1,9 @@
+# 1.2.1
+
+### Additions
+- Added Brazilian Portuguese translation
+
+
 # 1.2.0
 
 ### Additions
