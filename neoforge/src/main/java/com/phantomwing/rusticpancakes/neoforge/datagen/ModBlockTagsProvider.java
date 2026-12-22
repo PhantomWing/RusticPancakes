@@ -5,6 +5,7 @@ import com.phantomwing.rusticpancakes.block.ModBlocks;
 import com.phantomwing.rusticpancakes.tags.ModTags;
 import dev.architectury.registry.registries.RegistrySupplier;
 import net.minecraft.core.HolderLookup;
+import net.minecraft.tags.BlockTags;
 import net.minecraft.data.PackOutput;
 import net.minecraft.world.level.block.Block;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
@@ -30,5 +31,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         PANCAKES.forEach(block -> this.tag(ModTags.Blocks.PANCAKES).add(block.get().builtInRegistryHolder().key()));
+        // From 26.3 rain, snow and lightning stop only at the blocks in this tag, not at any solid one. The pancakes
+        // copy vanilla's cake, which counts as solid however much is eaten, and go in as the cake does.
+        this.tag(BlockTags.BLOCKS_MOTION_NO_LEAVES).addTag(ModTags.Blocks.PANCAKES);
     }
 }
