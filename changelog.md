@@ -1,3 +1,9 @@
+# 1.2.2
+
+### Fixes
+- Fixed rain, snow and lightning falling through pancakes
+
+
 # 1.2.1
 
 ### Additions
