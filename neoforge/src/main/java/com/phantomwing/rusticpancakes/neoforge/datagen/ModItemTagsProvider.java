@@ -1,6 +1,5 @@
 package com.phantomwing.rusticpancakes.neoforge.datagen;
 
-import com.phantomwing.rusticpancakes.RusticPancakes;
 import com.phantomwing.rusticpancakes.item.ModItems;
 import com.phantomwing.rusticpancakes.tags.CommonTags;
 import com.phantomwing.rusticpancakes.tags.CompatibilityTags;
@@ -19,7 +18,7 @@ import java.util.concurrent.CompletableFuture;
 
 public class ModItemTagsProvider extends ItemTagsProvider {
     public ModItemTagsProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(output, lookupProvider, RusticPancakes.MOD_ID);
+        super(output, lookupProvider);
     }
 
     @Override

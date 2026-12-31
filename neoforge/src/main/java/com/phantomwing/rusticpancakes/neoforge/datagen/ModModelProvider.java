@@ -23,7 +23,7 @@ public class ModModelProvider extends ModelProvider {
     private static final int DEFAULT_ANGLE_OFFSET = 180;
 
     public ModModelProvider(PackOutput output) {
-        super(output, RusticPancakes.MOD_ID);
+        super(output);
     }
 
     @Override

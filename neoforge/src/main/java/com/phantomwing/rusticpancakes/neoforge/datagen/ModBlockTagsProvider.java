@@ -1,6 +1,5 @@
 package com.phantomwing.rusticpancakes.neoforge.datagen;
 
-import com.phantomwing.rusticpancakes.RusticPancakes;
 import com.phantomwing.rusticpancakes.block.ModBlocks;
 import com.phantomwing.rusticpancakes.tags.ModTags;
 import dev.architectury.registry.registries.RegistrySupplier;
@@ -25,7 +24,7 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
     );
 
     public ModBlockTagsProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {
-        super(output, lookupProvider, RusticPancakes.MOD_ID);
+        super(output, lookupProvider);
     }
 
     @Override
