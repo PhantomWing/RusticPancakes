@@ -29,6 +29,8 @@ public class ModItemModelProvider extends ItemModelProvider {
         simpleItem(ModItems.VEGETABLE_PANCAKES);
         simpleItem(ModItems.PUMPKIN_PANCAKE);
         simpleItem(ModItems.PUMPKIN_PANCAKES);
+        simpleItem(ModItems.FROZEN_PANCAKE);
+        simpleItem(ModItems.FROZEN_PANCAKES);
         simpleItem(ModItems.PANCAKE);
         simpleItem(ModItems.PANCAKES);
     }

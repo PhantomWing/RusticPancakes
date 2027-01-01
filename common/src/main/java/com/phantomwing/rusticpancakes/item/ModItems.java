@@ -49,6 +49,9 @@ public class ModItems {
     public static final RegistrySupplier<Item> PUMPKIN_PANCAKES = registerBlockWithTab(ModBlocks.PUMPKIN_PANCAKES, bowlItem());
     public static final RegistrySupplier<Item> PUMPKIN_PANCAKE = registerWithTab("pumpkin_pancake", () -> new ConsumableItem(
             baseItem().food(FoodValues.PUMPKIN_PANCAKE), true));
+    public static final RegistrySupplier<Item> FROZEN_PANCAKES = registerBlockWithTab(ModBlocks.FROZEN_PANCAKES, bowlItem());
+    public static final RegistrySupplier<Item> FROZEN_PANCAKE = registerWithTab("frozen_pancake", () -> new ConsumableItem(
+            baseItem().food(FoodValues.FROZEN_PANCAKE), true));
 
     // Helper functions
     public static Item.Properties baseItem() {

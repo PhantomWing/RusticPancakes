@@ -32,4 +32,7 @@ public class FoodValues {
     public static final FoodProperties PUMPKIN_PANCAKE = (new FoodProperties.Builder())
             .nutrition(4).saturationModifier(0.6F)
             .effect(new MobEffectInstance(MobEffects.HEALTH_BOOST, 600, 0, false, false), 1.0F).build();
+    public static final FoodProperties FROZEN_PANCAKE = (new FoodProperties.Builder())
+            .nutrition(4).saturationModifier(0.6F)
+            .effect(new MobEffectInstance(MobEffects.NIGHT_VISION, 900, 0, false, false), 1.0F).build();
 }

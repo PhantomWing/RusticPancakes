@@ -20,6 +20,7 @@ public class ModTags {
     // Item tags
     public static class Items {
         public static final TagKey<Item> CHERRY_BLOSSOM_INGREDIENTS = tag("cherry_blossom_ingredients");
+        public static final TagKey<Item> ICE_INGREDIENTS = tag("ice_ingredients");
         public static final TagKey<Item> SYRUP_INGREDIENTS = tag("syrup_ingredients");
         public static final TagKey<Item> SYRUP = tag("syrup");
         public static final TagKey<Item> PANCAKES = tag("pancakes");

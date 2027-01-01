@@ -1,3 +1,9 @@
+# 1.3.0
+
+### Additions
+- Added Frozen Pancakes
+
+
 # 1.2.3
 
 ### Additions

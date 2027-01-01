@@ -55,6 +55,7 @@ public class ModRecipeProvider extends RecipeProvider {
         pancakeRecipes(output, ModItems.VEGETABLE_PANCAKES, ModItems.VEGETABLE_PANCAKE, Ingredient.of(CommonTags.FOODS_MILK), Ingredient.of(Tags.Items.FOODS_VEGETABLE));
         pancakeRecipes(output, ModItems.CHERRY_BLOSSOM_PANCAKES, ModItems.CHERRY_BLOSSOM_PANCAKE, Ingredient.of(CommonTags.FOODS_MILK), Ingredient.of(ModTags.Items.CHERRY_BLOSSOM_INGREDIENTS));
         pancakeRecipes(output, ModItems.PUMPKIN_PANCAKES, ModItems.PUMPKIN_PANCAKE, Ingredient.of(ModTags.Items.SYRUP), Ingredient.of(CommonTags.FOODS_PUMPKIN), Ingredient.of(Items.SUGAR));
+        pancakeRecipes(output, ModItems.FROZEN_PANCAKES, ModItems.FROZEN_PANCAKE, Ingredient.of(CommonTags.FOODS_MILK), Ingredient.of(ModTags.Items.ICE_INGREDIENTS));
     }
 
     protected static void pancakeRecipes(@NotNull RecipeOutput recipeOutput, @NotNull RegistrySupplier<Item> pancakeBlock, @NotNull RegistrySupplier<Item> singlePancake, Ingredient topping, Ingredient ingredient) {
