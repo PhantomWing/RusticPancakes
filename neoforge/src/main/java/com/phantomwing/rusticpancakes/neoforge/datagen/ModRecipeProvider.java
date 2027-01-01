@@ -74,6 +74,7 @@ public class ModRecipeProvider extends RecipeProvider {
         pancakeRecipes(ModItems.VEGETABLE_PANCAKES, ModItems.VEGETABLE_PANCAKE, tag(CommonTags.FOODS_MILK), tag(Tags.Items.FOODS_VEGETABLE));
         pancakeRecipes(ModItems.CHERRY_BLOSSOM_PANCAKES, ModItems.CHERRY_BLOSSOM_PANCAKE, tag(CommonTags.FOODS_MILK), tag(ModTags.Items.CHERRY_BLOSSOM_INGREDIENTS));
         pancakeRecipes(ModItems.PUMPKIN_PANCAKES, ModItems.PUMPKIN_PANCAKE, tag(ModTags.Items.SYRUP), tag(CommonTags.FOODS_PUMPKIN), Ingredient.of(Items.SUGAR));
+        pancakeRecipes(ModItems.FROZEN_PANCAKES, ModItems.FROZEN_PANCAKE, tag(CommonTags.FOODS_MILK), tag(ModTags.Items.ICE_INGREDIENTS));
     }
 
     protected void pancakeRecipes(@NotNull RegistrySupplier<Item> pancakeBlock, @NotNull RegistrySupplier<Item> singlePancake, Ingredient topping, Ingredient ingredient) {

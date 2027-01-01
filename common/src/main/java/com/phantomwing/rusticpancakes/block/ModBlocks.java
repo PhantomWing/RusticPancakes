@@ -23,6 +23,7 @@ public class ModBlocks {
     public static final RegistrySupplier<Block> CHERRY_BLOSSOM_PANCAKES = registerPancakes("cherry_blossom_pancakes", () -> ModItems.CHERRY_BLOSSOM_PANCAKE.get());
     public static final RegistrySupplier<Block> VEGETABLE_PANCAKES = registerPancakes("vegetable_pancakes", () -> ModItems.VEGETABLE_PANCAKE.get());
     public static final RegistrySupplier<Block> PUMPKIN_PANCAKES = registerPancakes("pumpkin_pancakes", () -> ModItems.PUMPKIN_PANCAKE.get());
+    public static final RegistrySupplier<Block> FROZEN_PANCAKES = registerPancakes("frozen_pancakes", () -> ModItems.FROZEN_PANCAKE.get());
 
     private static RegistrySupplier<Block> registerPancakes(String name, Supplier<Item> servingItem) {
         ResourceKey<Block> key = ResourceKey.create(Registries.BLOCK, RusticPancakes.resourceLocation(name));

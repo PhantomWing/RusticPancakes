@@ -1,3 +1,25 @@
+# 1.3.0
+
+### Additions
+- Added Frozen Pancakes
+- Ported to Minecraft 26.4 and 26.4.1
+
+### Fixes
+- Fixed spectators being able to put pancakes back onto a placed stack
+
+
+# 1.2.2
+
+### Fixes
+- Fixed rain, snow and lightning falling through pancakes
+
+
+# 1.2.1
+
+### Additions
+- Added Brazilian Portuguese translations (thank you McThaWeb!)
+
+
 # 1.2.0
 
 ### Additions
@@ -7,8 +29,6 @@
 - Added advancements: Batter Up!, A Taste of Sweetness and Fresh Off the Griddle
 - Added Spanish (Argentina), Spanish (Chile), Kazakh, Korean, Russian and Ukrainian translations, carried over from Rustic Delight (thank you ex0planet, vlaster666, ninsent, TAILS, MaxKuz67, JedaiGames and hikarosato!)
 - Added translations for the mod's item and block tags, which recipe viewers such as JEI show
-- Ported to Minecraft 26.4 and 26.4.1
-- Added Brazilian Portuguese translations (thank you McThaWeb!)
 
 ### Changes
 - Now requires Architectury API
@@ -22,8 +42,6 @@
 - Fixed a malformed Japanese translation file, and the creative tab being called Rustic Delight in Japanese
 - Eating Batter now gives its bowl back, as drinking Syrup gives back its bottle
 - Comparators beside a placed stack now read how many pancakes are left on it; a full plate used to read 0
-- Fixed rain, snow and lightning falling through pancakes
-- Fixed spectators being able to put pancakes back onto a placed stack
 
 
 # 1.1.0

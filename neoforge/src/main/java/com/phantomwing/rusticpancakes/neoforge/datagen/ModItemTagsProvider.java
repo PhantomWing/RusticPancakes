@@ -29,6 +29,15 @@ public class ModItemTagsProvider extends ItemTagsProvider {
                 key(Items.CHERRY_SAPLING)
         );
 
+        this.tag(ModTags.Items.ICE_INGREDIENTS).add(
+                key(Items.ICE_BALL),
+                key(Items.ICE_CRYSTAL),
+                key(Items.BRITTLE_ICE),
+                key(Items.ICE),
+                key(Items.PACKED_ICE),
+                key(Items.BLUE_ICE)
+        );
+
         this.tag(CommonTags.FOODS_MILK).add(key(Items.MILK_BUCKET));
         this.tag(CommonTags.FOODS_PUMPKIN).add(key(Items.PUMPKIN));
         // Fabric API had no c:eggs before 1.21.4, and a recipe naming a tag that doesn't exist doesn't load.
