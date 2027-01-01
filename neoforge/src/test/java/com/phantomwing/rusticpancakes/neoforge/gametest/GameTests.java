@@ -16,6 +16,7 @@ public final class GameTests {
             test("holding_another_pancake_still_takes_one", PancakeGameTest::holdingAnotherPancakeStillTakesOne).maxTicks(200),
             test("the_last_pancake_comes_out_once_and_drops_the_bowl", PancakeGameTest::theLastPancakeComesOutOnceAndDropsTheBowl).maxTicks(200),
             test("sneaking_with_a_pancake_puts_it_back", PancakeGameTest::sneakingWithAPancakePutsItBack).maxTicks(200),
+            test("a_spectator_puts_no_pancake_back", PancakeGameTest::aSpectatorPutsNoPancakeBack),
             test("a_stack_stops_at_twelve", PancakeGameTest::aStackStopsAtTwelve).maxTicks(200),
             test("breaking_a_stack_drops_what_is_left", PancakeGameTest::breakingAStackDropsWhatIsLeft),
             test("placed_stacks_keep_their_height", PancakeGameTest::placedStacksKeepTheirHeight),
