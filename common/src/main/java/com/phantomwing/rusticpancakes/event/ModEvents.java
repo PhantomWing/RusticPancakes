@@ -24,7 +24,8 @@ public class ModEvents {
      */
     private static void allowPuttingPancakesBack() {
         InteractionEvent.RIGHT_CLICK_BLOCK.register((player, hand, pos, face) -> {
-            if (!player.isSecondaryUseActive()) {
+            // A spectator's click comes this way too.
+            if (player.isSpectator() || !player.isSecondaryUseActive()) {
                 return EventResult.pass();
             }
 
