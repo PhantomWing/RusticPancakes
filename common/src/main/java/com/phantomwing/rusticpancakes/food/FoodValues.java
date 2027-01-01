@@ -15,6 +15,7 @@ public class FoodValues {
     public static final FoodProperties CHERRY_BLOSSOM_PANCAKE = food(4, 0.6F);
     public static final FoodProperties VEGETABLE_PANCAKE = food(4, 0.6F);
     public static final FoodProperties PUMPKIN_PANCAKE = food(4, 0.6F);
+    public static final FoodProperties FROZEN_PANCAKE = food(4, 0.6F);
 
     private static FoodProperties food(int nutrition, float saturation) {
         return new FoodProperties.Builder().nutrition(nutrition).saturationModifier(saturation).build();
