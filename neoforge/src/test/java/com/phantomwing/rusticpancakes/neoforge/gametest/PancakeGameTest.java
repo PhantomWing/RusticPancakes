@@ -3,12 +3,14 @@ package com.phantomwing.rusticpancakes.neoforge.gametest;
 import com.phantomwing.rusticpancakes.block.ModBlocks;
 import com.phantomwing.rusticpancakes.block.custom.PancakeBlock;
 import com.phantomwing.rusticpancakes.item.ModItems;
+import dev.architectury.event.events.common.InteractionEvent;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.gametest.framework.GameTestHelper;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.entity.item.ItemEntity;
+import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -119,6 +121,27 @@ public final class PancakeGameTest {
             expectCount(helper, player, ModItems.PANCAKE.get(), 2, "putting a pancake back");
             helper.succeed();
         });
+    }
+
+    /**
+     * A spectator who sneaks with a pancake in hand changes nothing, as spectators change no block. The right-click event is
+     * fired as it is, since the server's mock players say they never spectate.
+     */
+    public static void aSpectatorPutsNoPancakeBack(GameTestHelper helper) {
+        placeStack(helper, ModBlocks.PANCAKES.get(), 6);
+        Player player = helper.makeMockPlayer(GameType.SPECTATOR);
+        player.setItemInHand(InteractionHand.MAIN_HAND, new ItemStack(ModItems.PANCAKE.get(), 3));
+        player.setShiftKeyDown(true);
+
+        InteractionEvent.RIGHT_CLICK_BLOCK.invoker().click(player, InteractionHand.MAIN_HAND, helper.absolutePos(STACK), Direction.UP);
+
+        expectPancakes(helper, 6);
+        int held = player.getMainHandItem().getCount();
+        if (held != 3) {
+            fail(helper, "a spectator holding 3 pancakes has " + held + " left after sneaking with them at a stack");
+        } else {
+            helper.succeed();
+        }
     }
 
     /** At twelve the stack is full: the pancake stays in hand and the stack stays as it is. */
