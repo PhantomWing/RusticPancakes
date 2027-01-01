@@ -1,9 +1,11 @@
-// 1.20.1	2025-02-16T14:02:44.8511228	Item Models: rusticpancakes
+// 1.20.1	2027-01-01T16:14:10.7482977	Item Models: rusticpancakes
 095f561a7edc690a5fac15330bca501dce891168 assets/rusticpancakes/models/item/batter.json
 5c4f2910a028a187b00449c3085953e3b234dcdb assets/rusticpancakes/models/item/cherry_blossom_pancake.json
 d6ddf3a62448c3c974df11976b7370e276075d8d assets/rusticpancakes/models/item/cherry_blossom_pancakes.json
 9cb0fd8e9bffc0e8b3fa7fcdde3cb510cff30807 assets/rusticpancakes/models/item/chocolate_pancake.json
 e464921479a3c37084064907722058b7b8741af3 assets/rusticpancakes/models/item/chocolate_pancakes.json
+61a3fe56c3b97751fdeb8ba59fa230a77d45aa73 assets/rusticpancakes/models/item/frozen_pancake.json
+3ec004ec82cd84338d73f68f5252302225669b1c assets/rusticpancakes/models/item/frozen_pancakes.json
 3120ecb8749548e76669b36e20f927edf3d7ca05 assets/rusticpancakes/models/item/honey_pancake.json
 5f0e4cd3d3a575dc6835506fb6fd709ded020ac9 assets/rusticpancakes/models/item/honey_pancakes.json
 f60512438aa8b73b613c003031d25a94e2e323a2 assets/rusticpancakes/models/item/pancake.json

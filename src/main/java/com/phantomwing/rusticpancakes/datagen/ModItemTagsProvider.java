@@ -30,6 +30,13 @@ public class ModItemTagsProvider extends ItemTagsProvider {
                 Items.CHERRY_SAPLING
         );
 
+        this.tag(ModTags.Items.ICE_INGREDIENTS).add(
+                Items.SNOWBALL,
+                Items.ICE,
+                Items.PACKED_ICE,
+                Items.BLUE_ICE
+        );
+
         // Milk
         this.tag(ForgeTags.MILK).add(Items.MILK_BUCKET);
 

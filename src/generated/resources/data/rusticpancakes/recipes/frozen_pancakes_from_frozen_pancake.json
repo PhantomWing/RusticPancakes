@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "rusticpancakes:frozen_pancake"
+    },
+    {
+      "item": "rusticpancakes:frozen_pancake"
+    },
+    {
+      "item": "rusticpancakes:frozen_pancake"
+    },
+    {
+      "item": "rusticpancakes:frozen_pancake"
+    },
+    {
+      "item": "rusticpancakes:frozen_pancake"
+    },
+    {
+      "item": "rusticpancakes:frozen_pancake"
+    },
+    {
+      "item": "minecraft:bowl"
+    }
+  ],
+  "result": {
+    "item": "rusticpancakes:frozen_pancakes"
+  }
+}
