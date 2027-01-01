@@ -36,4 +36,7 @@ public class ConsumableValues {
     public static final Consumable PUMPKIN_PANCAKE = Consumables.defaultFood()
             .onConsume(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(MobEffects.HEALTH_BOOST, 600, 0, false, false), 1.0F))
             .build();
+    public static final Consumable FROZEN_PANCAKE = Consumables.defaultFood()
+            .onConsume(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 900, 0, false, false), 1.0F))
+            .build();
 }

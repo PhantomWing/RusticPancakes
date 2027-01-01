@@ -21,7 +21,8 @@ public class ModBlockTagsProvider extends BlockTagsProvider {
             ModBlocks.CHOCOLATE_PANCAKES,
             ModBlocks.CHERRY_BLOSSOM_PANCAKES,
             ModBlocks.VEGETABLE_PANCAKES,
-            ModBlocks.PUMPKIN_PANCAKES
+            ModBlocks.PUMPKIN_PANCAKES,
+            ModBlocks.FROZEN_PANCAKES
     );
 
     public ModBlockTagsProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider) {

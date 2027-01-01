@@ -34,6 +34,7 @@ public class ModModelProvider extends ModelProvider {
         pancakeBlock(blockModels, ModBlocks.CHERRY_BLOSSOM_PANCAKES.get());
         pancakeBlock(blockModels, ModBlocks.VEGETABLE_PANCAKES.get());
         pancakeBlock(blockModels, ModBlocks.PUMPKIN_PANCAKES.get());
+        pancakeBlock(blockModels, ModBlocks.FROZEN_PANCAKES.get());
 
         simpleItem(itemModels, ModItems.BATTER);
         simpleItem(itemModels, ModItems.SYRUP);
@@ -47,6 +48,8 @@ public class ModModelProvider extends ModelProvider {
         simpleItem(itemModels, ModItems.VEGETABLE_PANCAKES);
         simpleItem(itemModels, ModItems.PUMPKIN_PANCAKE);
         simpleItem(itemModels, ModItems.PUMPKIN_PANCAKES);
+        simpleItem(itemModels, ModItems.FROZEN_PANCAKE);
+        simpleItem(itemModels, ModItems.FROZEN_PANCAKES);
         simpleItem(itemModels, ModItems.PANCAKE);
         simpleItem(itemModels, ModItems.PANCAKES);
     }
