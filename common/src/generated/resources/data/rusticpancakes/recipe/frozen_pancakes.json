@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "B": "minecraft:bowl",
+    "M": "rusticpancakes:batter",
+    "T": "#c:foods/milk",
+    "X": "#rusticpancakes:ice_ingredients",
+    "Y": "#rusticpancakes:ice_ingredients"
+  },
+  "pattern": [
+    " T ",
+    "XMX",
+    "YBY"
+  ],
+  "result": {
+    "id": "rusticpancakes:frozen_pancakes"
+  }
+}
