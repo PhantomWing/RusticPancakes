@@ -38,6 +38,7 @@ public class BlockLootTables extends BlockLootSubProvider {
         dropPancakeBlock(ModBlocks.CHERRY_BLOSSOM_PANCAKES.get(), ModItems.CHERRY_BLOSSOM_PANCAKE.get());
         dropPancakeBlock(ModBlocks.VEGETABLE_PANCAKES.get(), ModItems.VEGETABLE_PANCAKE.get());
         dropPancakeBlock(ModBlocks.PUMPKIN_PANCAKES.get(), ModItems.PUMPKIN_PANCAKE.get());
+        dropPancakeBlock(ModBlocks.FROZEN_PANCAKES.get(), ModItems.FROZEN_PANCAKE.get());
     }
 
     // The contents of this Iterable are used for validation.
