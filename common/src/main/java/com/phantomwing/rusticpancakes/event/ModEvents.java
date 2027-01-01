@@ -33,7 +33,8 @@ public class ModEvents {
     }
 
     private static InteractionResult putPancakeBack(Player player, InteractionHand hand, BlockPos pos, Direction face) {
-        if (!player.isSecondaryUseActive()) {
+        // A spectator's click comes this way too.
+        if (player.isSpectator() || !player.isSecondaryUseActive()) {
             return InteractionResult.PASS;
         }
 

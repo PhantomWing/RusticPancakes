@@ -1,3 +1,12 @@
+# 1.3.0
+
+### Additions
+- Added Frozen Pancakes
+
+### Fixes
+- Fixed spectators being able to put pancakes back onto a placed stack
+
+
 # 1.2.1
 
 ### Additions
