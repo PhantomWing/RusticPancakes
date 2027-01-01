@@ -25,6 +25,8 @@ public class ModBlocks {
             () -> new PancakeBlock(ModItems.VEGETABLE_PANCAKE, Block.Properties.copy(Blocks.CAKE).sound(SoundType.WOOD)));
     public static final RegistryObject<Block> PUMPKIN_PANCAKES = BLOCKS.register("pumpkin_pancakes",
             () -> new PancakeBlock(ModItems.PUMPKIN_PANCAKE, Block.Properties.copy(Blocks.CAKE).sound(SoundType.WOOD)));
+    public static final RegistryObject<Block> FROZEN_PANCAKES = BLOCKS.register("frozen_pancakes",
+            () -> new PancakeBlock(ModItems.FROZEN_PANCAKE, Block.Properties.copy(Blocks.CAKE).sound(SoundType.WOOD)));
 
     public static void register(IEventBus eventBus) {
         BLOCKS.register(eventBus);
